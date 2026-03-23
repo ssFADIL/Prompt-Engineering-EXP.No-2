@@ -22,4 +22,6 @@ Your goal is to determine which combination of prompting technique + platform pr
 
 OUTPUT:
 
+[Prompt ex-2.pdf](https://github.com/user-attachments/files/26177083/Prompt.ex-2.pdf)
+
 RESULT:
